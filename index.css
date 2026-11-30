@@ -80,11 +80,13 @@ a{
 }
 
 button{
+    margin-top: 1%;
+    margin-bottom: 1%;
     color: var(--button-font-color);
     font-family: var(--button-font);
     background-color: var(--button-color);
     font-size: 1.5em;
-    padding: 15px;
+    padding: 1.5em;
     transition: ease 0.3s;
     border-radius: 15px
 }
@@ -112,6 +114,5 @@ button:active {
 }
 
 .note{
-    color: grey;
-    text-shadow: 5px 5px 10px;
+    color: rgba(128, 128, 128, 0.5);
 }
