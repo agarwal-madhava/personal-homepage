@@ -77,6 +77,7 @@ a{
     color: var(--link-text-color);
     font-family: var(--link-text-font);
     text-decoration: var(--accent-color) underline;
+    font-size: 1.5em;
 }
 
 button{
